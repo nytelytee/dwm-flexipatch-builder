@@ -1,17 +1,17 @@
-# How to use
+# What
+
+A build script for dwm-flexipatch that wraps [flexipatch-finalizer](https://github.com/bakkeby/flexipatch-finalizer).
+This repository also doubles as showing my dwm `config.h` and dwm-flexipatch `patches.h`.
+
+# How
 
 1. Clone, recurse submodules.
    By default, the submodule which will go to the source directory points at my dwm-flexipatch fork,
    you are free to change it.
-
 2. Either use my `config.h` and `patches.h` or copy `source/config.def.h -> config.h` and `source/patches.def.h -> patches.h`
    and edit.
-
 3. Run `./finalize.sh`.
-
 4. CD into `final` and run `make clean install` as root.
-
-# How it works
 
 The `finalize.sh` program expects a valid dwm-flexipatch (any flexipatch project probably works, really) project to be in the
 `source` directory.
