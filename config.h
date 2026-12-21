@@ -110,7 +110,7 @@ static char *colors[][ColCount] = {
 static const char *const autostart[] = {
 	"sh", "-c", "set-wallpaper && ~/projects/scripts/other/xsecurelock-saver", NULL,
 	// "easyeffects", "--service-mode", "--hide-window", NULL,
-	"/usr/lib/mate-polkit/polkit-mate-authentication-agent", NULL,
+	"/usr/lib/mate-polkit/polkit-mate-authentication-agent-1", NULL,
 	"picom", NULL,
 	"dwmblocks", NULL,
 	"dunst", NULL,
