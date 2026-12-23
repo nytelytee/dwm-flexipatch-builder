@@ -1,6 +1,6 @@
 # What
 
-A build script for bakebby's flexipatch projects that wraps
+A wrapper script for
 [flexipatch-finalizer](https://github.com/bakkeby/flexipatch-finalizer).
 This repository also serves as a reference for my `config.h` and `patches.h`
 for various flexipatch projects.
