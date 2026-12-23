@@ -1,3 +1,6 @@
 [submodule "source"]
 	path = dwm/source
 	url = https://github.com/nytelytee/dwm-flexipatch
+[submodule "dmenu/source"]
+	path = dmenu/source
+	url = https://github.com/nytelytee/dmenu-flexipatch
