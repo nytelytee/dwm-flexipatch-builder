@@ -12,5 +12,7 @@ char *colors[][2] = {
 };
 
 static unsigned int lines      = 0;
+static unsigned int lineheight = 23;
+static unsigned int min_lineheight = 8;
 
 static const char worddelimiters[] = " ";

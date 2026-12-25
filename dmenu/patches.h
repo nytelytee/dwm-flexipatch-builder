@@ -4,3 +4,4 @@
 #define SEPARATOR_PATCH 1
 #define XRESOURCES_PATCH 1
 #define XYW_PATCH 1
+#define LINE_HEIGHT_PATCH 1
