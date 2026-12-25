@@ -203,10 +203,10 @@ static const BarRule barrules[] = {
 
 static const float mfact     = 0.55;
 static const int nmaster     = 1;
-static const int resizehints = 1;
+static const int resizehints = 0;
 static const int lockfullscreen = 1;
 static const int refreshrate = 120;
-static const int decorhints  = 1;
+static const int decorhints  = 0;
 
 #define FORCE_VSPLIT 1
 
