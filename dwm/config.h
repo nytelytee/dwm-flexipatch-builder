@@ -276,12 +276,18 @@ static const Key on_empty_keys[] = {
 	{  0,         XK_f,          spawn,                  {.v = firefoxcmd } },
 };
 
+void grabspawn(const Arg* arg) {
+	ungrabkeyboard(arg);
+	spawn(arg);
+	regrabkeyboard(arg);
+}
+
 static const Key keys[] = {
 	/* modifier                      key            function                argument */
-	{  MODKEY,                       XK_p,          spawn,                  {.v = dmenucmd } },
+	{  MODKEY,                       XK_p,          grabspawn,              {.v = dmenucmd } },
 	{  MODKEY|ShiftMask,             XK_Return,     spawn,                  {.v = termcmd } },
 	{  Mod2Mask|ShiftMask,           XK_Return,     spawn,                  {.v = termcmd } },
-	{  MODKEY,                       XK_grave,      spawn,                  {.v = typecharactercmd } },
+	{  MODKEY,                       XK_grave,      grabspawn,              {.v = typecharactercmd } },
 	{  MODKEY,                       XK_b,          togglebar,              {0} },
 	{  MODKEY,                       XK_j,          focusstack,             {.i = +1 } },
 	{  MODKEY,                       XK_k,          focusstack,             {.i = -1 } },
